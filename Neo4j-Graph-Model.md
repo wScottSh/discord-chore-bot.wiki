@@ -1,5 +1,3 @@
-### Neo4j Graph Model
-
 **Nodes:**
 
 1. **User:** The User node represents a Discord user and contains the following property:
